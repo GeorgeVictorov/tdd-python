@@ -23,9 +23,9 @@ class BankingAppTest(unittest.TestCase):
     def test_banking_debit_method_negative_input(self):
         self.assertRaises(AssertionError, self.app.debit, -100)
 
-    @patch('app.Banking.credit', return_value=1700)
+    @patch('app.Banking.credit', return_value=1)
     def test_credit(self, credit):
-        self.assertEqual(credit(700), 1700)
+        self.assertEqual(credit(), 1)
 
 
 if __name__ == '__main__':
